@@ -26,7 +26,7 @@ howDetails:
   - "Connected the application through Flask, Vue, and MySQL."
   - "Documented the system as an AI product workflow rather than a model-only demo."
 pubDate: 2026-07-15
-heroImage: "/images/ogimage.png"
+heroImage: "/assets/rocket.png"
 ---
 
 ## What this note covers

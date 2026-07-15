@@ -27,7 +27,7 @@ howDetails:
   - "Record the result only after publication and review."
 ctaLink: "https://github.com/coreyhaines31/marketingskills/tree/main/skills/social"
 pubDate: 2026-07-12
-heroImage: "/images/ogimage.png"
+heroImage: "/assets/rocket.png"
 ---
 
 ## Proposed test loop

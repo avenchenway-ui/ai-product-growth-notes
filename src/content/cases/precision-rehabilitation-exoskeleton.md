@@ -26,7 +26,7 @@ howDetails:
   - "Considered the hardware-software relationship as part of the explanation."
   - "Separated the completed build from any later distribution hypothesis."
 pubDate: 2026-07-14
-heroImage: "/images/ogimage.png"
+heroImage: "/assets/rocket.png"
 ---
 
 ## Why it belongs in this portfolio

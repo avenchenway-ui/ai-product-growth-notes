@@ -27,7 +27,7 @@ howDetails:
   - "Mark untested language as a hypothesis."
 ctaLink: "https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing"
 pubDate: 2026-07-13
-heroImage: "/images/ogimage.png"
+heroImage: "/assets/rocket.png"
 ---
 
 ## Workflow

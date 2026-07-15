@@ -27,7 +27,7 @@ howDetails:
   - "Plan owned distribution and a post-launch feedback review."
 ctaLink: "https://github.com/coreyhaines31/marketingskills"
 pubDate: 2026-07-11
-heroImage: "/images/ogimage.png"
+heroImage: "/assets/rocket.png"
 ---
 
 ## Checklist boundary

@@ -15,7 +15,7 @@ if (!post) return Astro.redirect("/404");
 const { Content } = await post.render();
 const category = painPointCategories.find((item) => item.id === post.data.painPointCategory)?.label;
 ---
-<head><BaseHead title={`${post.data.title} | Project Note`} description={post.data.description} image={post.data.heroImage ?? "/images/ogimage.png"} /></head>
+<head><BaseHead title={`${post.data.title} | Project Note`} description={post.data.description} image={post.data.heroImage ?? "/assets/rocket.png"} /></head>
 <Layout>
   <section class="relative min-h-screen pt-32 sm:pt-40 pb-24 overflow-hidden"><div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
     <div class="flex items-center justify-between gap-4"><a href="/cases" class="inline-flex items-center gap-2 text-sm text-theme-sun-secondary dark:text-theme-moon-secondary">← Back to all notes</a>{category && <span class="px-3 py-1 text-xs rounded-full bg-theme-sun-accent/10 dark:bg-theme-moon-accent/20 text-theme-sun-accent dark:text-theme-moon-accent font-semibold">{category}</span>}</div>

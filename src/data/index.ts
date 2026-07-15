@@ -16,11 +16,11 @@ export const menuItems: MenuItem[] = [
 
 export const title = "Chenwei | AI Product & Growth Notes";
 export const description = SITE_DESCRIPTION;
-export const image = "/images/ogimage.png";
+export const image = "/assets/rocket.png";
 export const url = "https://github.com/avenchenway-ui/ai-product-growth-notes";
 
 export const ogImage = {
-	src: "/images/ogimage.png",
+	src: "/assets/rocket.png",
 	alt: "AI Product & Growth Notes",
 };
 
