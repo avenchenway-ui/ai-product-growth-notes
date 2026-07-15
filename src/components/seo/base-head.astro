@@ -1,0 +1,23 @@
+---
+import "src/styles/global.css";
+interface Props { title: string; description: string; image?: string; }
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const { title, description, image = "/images/ogimage.png" } = Astro.props;
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Chenwei",
+  description: "AI product and growth project notes.",
+  url: Astro.site?.toString(),
+};
+---
+<script is:inline>const theme = (() => { try { return localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch { return 'light'; } })(); document.documentElement.classList.toggle('dark', theme === 'dark');</script>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Jost:wght@300;400;500;600;700&display=swap" as="style" onload="this.setAttribute('rel','stylesheet')" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Jost:wght@300;400;500;600;700&display=swap" /></noscript>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><meta name="robots" content="index, follow" /><meta name="generator" content={Astro.generator} /><link rel="canonical" href={canonicalURL} />
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32" /><link rel="icon" href="/favicon-16x16.png" sizes="16x16" /><link rel="manifest" href="/manifest.json" />
+<title>{title}</title><meta name="description" content={description} />
+<meta property="og:type" content="website" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:image" content={new URL(image, Astro.url)} /><meta property="og:url" content={Astro.url} />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={new URL(image, Astro.url)} />
+<script is:inline type="application/ld+json" set:html={JSON.stringify(person)}></script>
+<link rel="sitemap" href="/sitemap-index.xml" /><link rel="alternate" type="application/rss+xml" title={`${title} RSS Feed`} href="/rss.xml" />

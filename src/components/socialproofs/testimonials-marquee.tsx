@@ -1,0 +1,2 @@
+const principles = ["A useful claim names its evidence.", "A feature explanation starts with the user task.", "A launch plan is a hypothesis until it reaches people."];
+export default function NotesMarquee() { return <section className="relative overflow-hidden py-12"><div className="mx-auto max-w-5xl px-4 grid gap-4 md:grid-cols-3">{principles.map((text) => <blockquote key={text} className="rounded-xl border border-theme-sun-border dark:border-theme-moon-border p-5 text-theme-sun-textMuted dark:text-theme-moon-textMuted">{text}</blockquote>)}</div></section>; }

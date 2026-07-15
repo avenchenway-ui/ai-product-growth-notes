@@ -1,0 +1,4 @@
+---
+const { resource } = Astro.props;
+---
+<article class="rounded-xl border border-theme-sun-border dark:border-theme-moon-border p-6"><p class="text-xs uppercase text-theme-sun-textMuted dark:text-theme-moon-textMuted">{resource.data.category}</p><h2 class="mt-2 text-xl font-semibold">{resource.data.title}</h2><p class="mt-2 text-sm text-theme-sun-textMuted dark:text-theme-moon-textMuted">{resource.data.description}</p><a class="mt-4 inline-block underline" href={`/resources/${resource.slug}/`}>Read source note</a></article>

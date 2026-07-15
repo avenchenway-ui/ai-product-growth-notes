@@ -1,0 +1,13 @@
+services:
+  portfolio:
+    image: ai-product-growth-notes:1.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: portfolio
+    environment:
+      - PORT=4321
+      - HOST=0.0.0.0
+    ports:
+      - "4321:4321"
+    restart: unless-stopped
