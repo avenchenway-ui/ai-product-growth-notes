@@ -9,6 +9,7 @@ import { clsx } from "@utils/index";
 type Props = CollectionEntry<"writing">["data"];
 
 const { title, description, pubDate, heroImage, readingTime } = Astro.props;
+const withBase = (path: string) => path.startsWith("/") ? `${import.meta.env.BASE_URL}${path.slice(1)}` : path;
 ---
 
 <html lang='en'>
@@ -28,7 +29,7 @@ const { title, description, pubDate, heroImage, readingTime } = Astro.props;
 			</h1>
 			<div class="flex flex-row gap-2 text-gray-500 font-medium">
 			  <p><FormattedDate date={pubDate.toString()} /></p>
-			  <span>·</span>
+			  <span>路</span>
 			  <p>{readingTime} min read</p>
 			</div>
 			<p class="text-lg text-gray-700 dark:text-gray-300 font-regular">
@@ -36,7 +37,7 @@ const { title, description, pubDate, heroImage, readingTime } = Astro.props;
 			</p>
 			{
 			  heroImage && (
-				<img src={heroImage} alt={title} class="w-full rounded-lg" />
+				<img src={withBase(heroImage)} alt={title} class="w-full rounded-lg" />
 			  )
 			}
 		  </div>
@@ -61,3 +62,4 @@ const { title, description, pubDate, heroImage, readingTime } = Astro.props;
 	  </Layout>
 	  
 </html>
+
