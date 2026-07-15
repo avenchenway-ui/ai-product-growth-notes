@@ -4,10 +4,10 @@
 
 Technical projects, explained as products. The parts I have not tested yet stay marked as unfinished.
 
-[**View the live site 鈫?*](https://avenchenway-ui.github.io/ai-product-growth-notes/)
-&nbsp;&nbsp;路&nbsp;&nbsp;
+[**View the live site →**](https://avenchenway-ui.github.io/ai-product-growth-notes/)
+&nbsp;&nbsp;·&nbsp;&nbsp;
 [Project notes](https://avenchenway-ui.github.io/ai-product-growth-notes/cases/)
-&nbsp;&nbsp;路&nbsp;&nbsp;
+&nbsp;&nbsp;·&nbsp;&nbsp;
 [Research notes](https://avenchenway-ui.github.io/ai-product-growth-notes/resources/)
 
 </div>
