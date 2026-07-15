@@ -1,9 +1,0 @@
----
-import { getCollection } from "astro:content";
-import { BaseHead } from "@components/seo";
-import Cases from "@components/socialproofs/cases.astro";
-import Layout from "@layouts/layout.astro";
-const caseStudies = (await getCollection("cases")).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
----
-<head><BaseHead title="Project notes | Chenwei" description="Completed AI and embedded projects plus clearly marked product-growth experiments." image="/assets/rocket.png" /></head>
-<Layout><main class="pt-24"><Cases caseStudies={caseStudies} /></main></Layout>

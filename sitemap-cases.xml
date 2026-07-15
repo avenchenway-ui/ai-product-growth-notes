@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://avenchenway-ui.github.io/cases</loc>
+        <lastmod>2026-07-15T15:04:40.870Z</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+      </url>
+
+      
+        <url>
+          <loc>https://avenchenway-ui.github.io/cases/ai-product-messaging-workflow</loc>
+          <lastmod>2026-07-13T00:00:00.000Z</lastmod>
+        <changefreq>daily</changefreq>
+          <priority>1.0</priority>
+        </url>
+      
+        <url>
+          <loc>https://avenchenway-ui.github.io/cases/intelligent-diagnosis-assistant</loc>
+          <lastmod>2026-07-15T00:00:00.000Z</lastmod>
+        <changefreq>daily</changefreq>
+          <priority>1.0</priority>
+        </url>
+      
+        <url>
+          <loc>https://avenchenway-ui.github.io/cases/seo-launch-checklist</loc>
+          <lastmod>2026-07-11T00:00:00.000Z</lastmod>
+        <changefreq>daily</changefreq>
+          <priority>1.0</priority>
+        </url>
+      
+        <url>
+          <loc>https://avenchenway-ui.github.io/cases/precision-rehabilitation-exoskeleton</loc>
+          <lastmod>2026-07-14T00:00:00.000Z</lastmod>
+        <changefreq>daily</changefreq>
+          <priority>1.0</priority>
+        </url>
+      
+        <url>
+          <loc>https://avenchenway-ui.github.io/cases/social-distribution-note-system</loc>
+          <lastmod>2026-07-12T00:00:00.000Z</lastmod>
+        <changefreq>daily</changefreq>
+          <priority>1.0</priority>
+        </url>
+      
+    </urlset>
+  

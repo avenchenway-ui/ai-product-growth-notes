@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avenchenway-ui.github.io/sitemap-index.xml
